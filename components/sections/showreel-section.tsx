@@ -3,7 +3,7 @@
 import React, { useState } from "react";
 
 // YouTube ID of the showreel
-const SHOWREEL_ID = "uBtjGNwPp-Q";
+const SHOWREEL_ID = "s2Du527QD6o";
 
 export function ShowreelSection() {
   const [playing, setPlaying] = useState(false);
